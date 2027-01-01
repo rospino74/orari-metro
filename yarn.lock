@@ -1283,7 +1283,7 @@ __metadata:
     tailwindcss: "npm:^4.3.5"
     tslib: "npm:^2.9.1"
     typescript: "npm:^6.0.3"
-    unplugin-icons: "npm:^24.0.0"
+    unplugin-icons: "npm:^24.0.1"
     vite: "npm:^8.4.0"
   languageName: unknown
   linkType: soft
@@ -1965,9 +1965,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"unplugin-icons@npm:^24.0.0":
-  version: 24.0.0
-  resolution: "unplugin-icons@npm:24.0.0"
+"unplugin-icons@npm:^24.0.1":
+  version: 24.0.1
+  resolution: "unplugin-icons@npm:24.0.1"
   dependencies:
     "@antfu/install-pkg": "npm:^1.1.0"
     "@iconify/utils": "npm:^3.1.7"
@@ -1991,7 +1991,7 @@ __metadata:
       optional: true
     svelte:
       optional: true
-  checksum: 10c0/eac9cba1924ab943544e29913d2de2b84839c73cb5896aa09ecc6cfa4e7fe4337da7ac2075e3b7a9555032c84841ffe4cf8b8e2b3c41c2dd9eee0864baa902d0
+  checksum: 10c0/f336ef5e9be2aaa696654d61d2aabc9dc7429be45b9ec99779824472c315255a9de08e1ec722a02a054e932a46761b41609e446288ae124b2efd6a23b4f913aa
   languageName: node
   linkType: hard
 
