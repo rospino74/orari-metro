@@ -53,12 +53,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@iconify-json/material-symbols@npm:^1.2.101":
-  version: 1.2.101
-  resolution: "@iconify-json/material-symbols@npm:1.2.101"
+"@iconify-json/material-symbols@npm:^1.2.103":
+  version: 1.2.103
+  resolution: "@iconify-json/material-symbols@npm:1.2.103"
   dependencies:
     "@iconify/types": "npm:*"
-  checksum: 10c0/3efef07df64ad4fcc1e97abfd22ccea4e96de1bc8e3230b095438e488d97a6dda7661563461239a25676376ea49b7bebf27cbee572f12d0dfe6860a5d461c51d
+  checksum: 10c0/2f62279a13060369d83fc007df2b87908653605172c51434bb3f8ea22dfe8b0f1b548dec994d7957d4ed4f202412bab2ae00e3555ac6ad4fbb0fd180a198c4e0
   languageName: node
   linkType: hard
 
@@ -1272,7 +1272,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "metro-orari@workspace:."
   dependencies:
-    "@iconify-json/material-symbols": "npm:^1.2.101"
+    "@iconify-json/material-symbols": "npm:^1.2.103"
     "@sveltejs/adapter-auto": "npm:^9.0.0"
     "@sveltejs/kit": "npm:^3.4.1"
     "@sveltejs/vite-plugin-svelte": "npm:^7.3.2"
